@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.gradio/
+.ipynb_checkpoints/
+distilbert-ner/
+distilbert-ner-final/
+ner_project/
+glove.6B*.txt
+glove.6B*.zip
